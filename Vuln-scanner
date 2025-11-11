@@ -1,0 +1,25 @@
+# 🌐 Network Vulnerability Scanner
+
+Python-based tool to detect open ports, identify basic vulnerabilities, and generate structured reports.
+
+---
+
+## 🚀 Features
+- Scans target networks for live hosts  
+- Detects open ports and common vulnerabilities  
+- Generates results in JSON and CSV  
+- Lightweight CLI interface  
+
+---
+
+## 🧠 Skills Demonstrated
+- Python scripting & socket programming  
+- Network reconnaissance (ICMP, TCP SYN)  
+- Basic vulnerability mapping (CVE reference)  
+- Report generation automation  
+
+---
+
+## ⚙️ Example Usage
+```bash
+python3 scanner.py --target 192.168.0.0/24 --output results.csv
